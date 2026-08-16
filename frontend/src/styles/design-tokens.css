@@ -1,0 +1,77 @@
+:root {
+  /* Color Palette - Neutral Enterprise System */
+  --bg-page: #F6F7F9;
+  --bg-surface: #FFFFFF;
+  --bg-surface-secondary: #F9FAFB;
+  --bg-hover: #F2F4F6;
+  --bg-active: #EEF2F6;
+  
+  /* Text Colors */
+  --text-primary: #17181A;
+  --text-secondary: #62666B;
+  --text-muted: #8A8F98;
+  --text-inverse: #FFFFFF;
+  
+  /* Borders */
+  --border-subtle: #E4E7EB;
+  --border-medium: #D1D5DB;
+  --border-focus: #2563EB;
+  
+  /* Primary Accent - Restrained Blue */
+  --accent-primary: #2563EB;
+  --accent-primary-hover: #1D4ED8;
+  --accent-subtle: #EFF6FF;
+  --accent-border: #BFDBFE;
+  
+  /* Semantic Colors */
+  --success: #16A34A;
+  --success-hover: #15803D;
+  --success-subtle: #F0FDF4;
+  --success-border: #BBF7D0;
+  --success-text: #166534;
+  
+  --warning: #D97706;
+  --warning-subtle: #FEF3C7;
+  --warning-border: #FDE68A;
+  --warning-text: #92400E;
+  
+  --danger: #DC2626;
+  --danger-hover: #B91C1C;
+  --danger-subtle: #FEF2F2;
+  --danger-border: #FECACA;
+  --danger-text: #991B1B;
+  
+  --info: #0284C7;
+  --info-subtle: #F0F9FF;
+  --info-border: #BAE6FD;
+  --info-text: #075985;
+  
+  /* Typography */
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  
+  /* Typography Scale */
+  --text-xs: 0.75rem;    /* 12px */
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 0.9375rem;/* 15px */
+  --text-lg: 1.125rem;   /* 18px */
+  --text-xl: 1.25rem;    /* 20px */
+  --text-2xl: 1.5rem;    /* 24px */
+  --text-3xl: 1.875rem;  /* 30px */
+  
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.06), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+  
+  /* Layout Dimensions */
+  --sidebar-width: 240px;
+  --header-height: 56px;
+}

@@ -1,0 +1,185 @@
+/* ==========================================================================
+   VISIONATTEND DESIGN TOKENS & SYSTEM
+   Light & Dark Mode Variables, Color Depth, Elevation & Typography
+   ========================================================================== */
+
+:root {
+  /* Color Palette - Light Mode */
+  --bg-app: #F4F7FB;
+  --bg-section: #EDF2F7;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #FFFFFF;
+  --bg-surface-secondary: #F8FAFC;
+  --bg-hover: #F1F5F9;
+  --bg-active: #E2E8F0;
+
+  /* Text Colors */
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+  --text-inverse: #FFFFFF;
+
+  /* Borders & Dividers */
+  --border-subtle: #E2E8F0;
+  --border-medium: #CBD5E1;
+  --border-focus: #2563EB;
+  --border-glass: rgba(226, 232, 240, 0.8);
+
+  /* Primary Brand: Deep Electric Indigo / Blue */
+  --primary: #2563EB;
+  --primary-hover: #1D4ED8;
+  --primary-active: #1E40AF;
+  --primary-subtle: #EFF6FF;
+  --primary-border: #BFDBFE;
+  --primary-glow: rgba(37, 99, 235, 0.25);
+  --accent-primary: var(--primary);
+  --accent-subtle: var(--primary-subtle);
+  --accent-border: var(--primary-border);
+
+  /* Secondary Accent: Biometric Cyan / Teal */
+  --accent-cyan: #06B6D4;
+  --accent-cyan-subtle: #ECFEFF;
+  --accent-cyan-border: #A5F3FC;
+
+  /* Status Colors */
+  --success: #10B981;
+  --success-hover: #059669;
+  --success-subtle: #ECFDF5;
+  --success-border: #A7F3D0;
+  --success-text: #065F46;
+  --success-glow: rgba(16, 185, 129, 0.25);
+
+  --warning: #F59E0B;
+  --warning-hover: #D97706;
+  --warning-subtle: #FFFBEB;
+  --warning-border: #FDE68A;
+  --warning-text: #92400E;
+  --warning-glow: rgba(245, 158, 11, 0.25);
+
+  --danger: #EF4444;
+  --danger-hover: #DC2626;
+  --danger-subtle: #FEF2F2;
+  --danger-border: #FECACA;
+  --danger-text: #991B1B;
+  --danger-glow: rgba(239, 68, 68, 0.25);
+
+  --info: #3B82F6;
+  --info-subtle: #EFF6FF;
+  --info-border: #BFDBFE;
+  --info-text: #1E40AF;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: 'Outfit', 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Typographic Scale */
+  --text-xs: 0.75rem;     /* 12px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 0.9375rem; /* 15px */
+  --text-lg: 1.125rem;    /* 18px */
+  --text-xl: 1.375rem;    /* 22px */
+  --text-2xl: 1.75rem;    /* 28px */
+  --text-3xl: 2.25rem;    /* 36px */
+  --text-4xl: 2.75rem;    /* 44px */
+
+  /* Layout Dimensions */
+  --sidebar-width: 256px;
+  --header-height: 60px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 4px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 6px 12px -2px rgba(15, 23, 42, 0.06), 0 3px 6px -2px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 12px 24px -4px rgba(15, 23, 42, 0.08), 0 6px 12px -4px rgba(15, 23, 42, 0.04);
+  --shadow-xl: 0 20px 32px -6px rgba(15, 23, 42, 0.12), 0 10px 16px -6px rgba(15, 23, 42, 0.06);
+
+  /* Motion & Timings */
+  --ease-spring: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-medium: 380ms;
+  --duration-slow: 600ms;
+}
+
+/* ==========================================================================
+   DARK MODE TOKENS
+   ========================================================================== */
+[data-theme="dark"] {
+  /* Color Palette - Dark Mode */
+  --bg-app: #080C14;
+  --bg-section: #0D131F;
+  --bg-surface: #111827;
+  --bg-surface-elevated: #162032;
+  --bg-surface-secondary: #0F172A;
+  --bg-hover: #1E293B;
+  --bg-active: #26354D;
+
+  /* Text Colors */
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+  --text-inverse: #0F172A;
+
+  /* Borders & Dividers */
+  --border-subtle: #1E293B;
+  --border-medium: #334155;
+  --border-focus: #3B82F6;
+  --border-glass: rgba(30, 41, 59, 0.7);
+
+  /* Primary Brand - Electric Accent in Dark */
+  --primary: #3B82F6;
+  --primary-hover: #60A5FA;
+  --primary-active: #2563EB;
+  --primary-subtle: rgba(59, 130, 246, 0.12);
+  --primary-border: rgba(59, 130, 246, 0.3);
+  --primary-glow: rgba(59, 130, 246, 0.35);
+  --accent-primary: var(--primary);
+  --accent-subtle: var(--primary-subtle);
+  --accent-border: var(--primary-border);
+
+  /* Secondary Accent */
+  --accent-cyan: #22D3EE;
+  --accent-cyan-subtle: rgba(34, 211, 238, 0.12);
+  --accent-cyan-border: rgba(34, 211, 238, 0.3);
+
+  /* Status Colors in Dark */
+  --success: #10B981;
+  --success-hover: #34D399;
+  --success-subtle: rgba(16, 185, 129, 0.14);
+  --success-border: rgba(16, 185, 129, 0.32);
+  --success-text: #6EE7B7;
+  --success-glow: rgba(16, 185, 129, 0.35);
+
+  --warning: #F59E0B;
+  --warning-hover: #FBBF24;
+  --warning-subtle: rgba(245, 158, 11, 0.14);
+  --warning-border: rgba(245, 158, 11, 0.32);
+  --warning-text: #FCD34D;
+  --warning-glow: rgba(245, 158, 11, 0.35);
+
+  --danger: #F87171;
+  --danger-hover: #EF4444;
+  --danger-subtle: rgba(239, 68, 68, 0.15);
+  --danger-border: rgba(239, 68, 68, 0.35);
+  --danger-text: #FCA5A5;
+  --danger-glow: rgba(239, 68, 68, 0.35);
+
+  --info: #60A5FA;
+  --info-subtle: rgba(59, 130, 246, 0.14);
+  --info-border: rgba(59, 130, 246, 0.32);
+  --info-text: #93C5FD;
+
+  /* Shadows in Dark Mode */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.4), 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 6px 12px -2px rgba(0, 0, 0, 0.5), 0 3px 6px -2px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 12px 24px -4px rgba(0, 0, 0, 0.6), 0 6px 12px -4px rgba(0, 0, 0, 0.4);
+  --shadow-xl: 0 20px 32px -6px rgba(0, 0, 0, 0.7), 0 10px 16px -6px rgba(0, 0, 0, 0.5);
+}
